@@ -14,3 +14,15 @@ Minimal, streaming-first, protocol-driven foundation for LLM-powered agents.
 | [axio-tools-mcp](https://github.com/axio-agent/axio-tools-mcp) | MCP server bridge |
 | [axio-tools-docker](https://github.com/axio-agent/axio-tools-docker) | Docker sandbox tools |
 | [axio-tui](https://github.com/axio-agent/axio-tui) | Terminal UI |
+
+## Development
+
+Clone all packages into a shared [uv workspace](https://github.com/axio-agent/workspace):
+
+```bash
+git clone https://github.com/axio-agent/workspace
+cd workspace
+make clone && make sync
+```
+
+Docs: [axio-agent/docs](https://github.com/axio-agent/docs)
